@@ -1,1 +1,1 @@
-console.log("Hello from project one");
+console.log("Hello from project main");
